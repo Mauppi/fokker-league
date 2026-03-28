@@ -1,0 +1,110 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/results_screen.gd" id="1_results"]
+
+[node name="ResultsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_results")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.09, 0.16, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Root" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="WinnerPanel" type="PanelContainer" parent="MarginContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WinnerBox" type="VBoxContainer" parent="MarginContainer/Root/WinnerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="WinnerTitleLabel" type="Label" parent="MarginContainer/Root/WinnerPanel/WinnerBox"]
+layout_mode = 2
+text = "League Winner"
+
+[node name="WinnerLabel" type="Label" parent="MarginContainer/Root/WinnerPanel/WinnerBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Winner:"
+
+[node name="BodyRow" type="HBoxContainer" parent="MarginContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="ScoreboardPanel" type="PanelContainer" parent="MarginContainer/Root/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+
+[node name="ScoreboardBox" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/ScoreboardPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ScoreboardHeader" type="Label" parent="MarginContainer/Root/BodyRow/ScoreboardPanel/ScoreboardBox"]
+layout_mode = 2
+text = "Final Standings"
+
+[node name="ScoreboardList" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/ScoreboardPanel/ScoreboardBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HistoryPanel" type="PanelContainer" parent="MarginContainer/Root/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+
+[node name="HistoryBox" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/HistoryPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HistoryHeader" type="Label" parent="MarginContainer/Root/BodyRow/HistoryPanel/HistoryBox"]
+layout_mode = 2
+text = "Round History"
+
+[node name="HistoryList" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/HistoryPanel/HistoryBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Return to Menu"

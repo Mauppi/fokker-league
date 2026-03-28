@@ -1,0 +1,131 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/lobby_screen.gd" id="1_lobby"]
+
+[node name="LobbyScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lobby")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.09, 0.16, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Root" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="ServerPanel" type="PanelContainer" parent="MarginContainer/Root"]
+layout_mode = 2
+unique_name_in_owner = true
+size_flags_horizontal = 3
+
+[node name="ServerBox" type="VBoxContainer" parent="MarginContainer/Root/ServerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ServerLabel" type="Label" parent="MarginContainer/Root/ServerPanel/ServerBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Lobby"
+
+[node name="LobbyHintLabel" type="Label" parent="MarginContainer/Root/ServerPanel/ServerBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Get everyone ready and start the league."
+
+[node name="BodyRow" type="HBoxContainer" parent="MarginContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="PlayersPanel" type="PanelContainer" parent="MarginContainer/Root/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+
+[node name="PlayersBox" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/PlayersPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PlayersHeader" type="Label" parent="MarginContainer/Root/BodyRow/PlayersPanel/PlayersBox"]
+layout_mode = 2
+text = "Players"
+
+[node name="PlayersList" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/PlayersPanel/PlayersBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="EventsPanel" type="PanelContainer" parent="MarginContainer/Root/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+
+[node name="EventsBox" type="VBoxContainer" parent="MarginContainer/Root/BodyRow/EventsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="MessagesHeader" type="Label" parent="MarginContainer/Root/BodyRow/EventsPanel/EventsBox"]
+layout_mode = 2
+text = "Recent Events"
+
+[node name="MessagesLabel" type="Label" parent="MarginContainer/Root/BodyRow/EventsPanel/EventsBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "No lobby events yet."
+
+[node name="ButtonRow" type="HBoxContainer" parent="MarginContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="ReadyButton" type="Button" parent="MarginContainer/Root/ButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Set Ready"
+
+[node name="StartButton" type="Button" parent="MarginContainer/Root/ButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start Match"
+
+[node name="LeaveButton" type="Button" parent="MarginContainer/Root/ButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Leave"

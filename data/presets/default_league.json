@@ -1,0 +1,31 @@
+{
+  "server_name": "Fokker League",
+  "game_mode": "classic",
+  "language": "english",
+  "vocabulary": "basic",
+  "port": 7000,
+  "max_players": 8,
+  "round_count": 5,
+  "round_time_seconds": 60,
+  "results_delay_seconds": 5,
+  "min_word_length": 3,
+  "max_words_per_submission": 5,
+  "letters_per_round": 9,
+  "vowels_per_round": 3,
+  "duplicate_policy": "zero_out_duplicates",
+  "per_scored_word_bonus": 0,
+  "longest_word_bonus": 0,
+  "bingo_bonus": 0,
+  "dictionary_path": "res://data/dictionaries/basic_words.txt",
+  "vowel_pool": ["A", "E", "I", "O", "U"],
+  "consonant_pool": ["B", "C", "D", "F", "G", "H", "J", "K", "L", "M", "N", "P", "R", "S", "T", "V", "W", "Y"],
+  "scoring": {
+    "3": 1,
+    "4": 2,
+    "5": 4,
+    "6": 7,
+    "7": 10,
+    "8": 14,
+    "9": 18
+  }
+}

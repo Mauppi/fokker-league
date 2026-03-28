@@ -1,0 +1,50 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="FokkerLeague"
+run/main_scene="res://scenes/bootstrap/bootstrap.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+ConfigService="*res://scripts/core/config_service.gd"
+AppState="*res://scripts/core/app_state.gd"
+DictionaryService="*res://scripts/services/dictionary_service.gd"
+MatchService="*res://scripts/gameplay/match_service.gd"
+NetworkManager="*res://scripts/network/network_manager.gd"
+ConfigServiceSingleton="*res://scripts/core/config_service.gd"
+AppStateSingleton="*res://scripts/core/app_state.gd"
+DictionaryServiceSingleton="*res://scripts/services/dictionary_service.gd"
+MatchServiceSingleton="*res://scripts/gameplay/match_service.gd"
+NetworkManagerSingleton="*res://scripts/network/network_manager.gd"
+
+[dotnet]
+
+project/assembly_name="FokkerLeague"
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
+theme/default_font_generate_mipmaps=true
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+anti_aliasing/quality/msaa_2d=1
+anti_aliasing/quality/use_debanding=true
+anti_aliasing/quality/screen_space_aa=2

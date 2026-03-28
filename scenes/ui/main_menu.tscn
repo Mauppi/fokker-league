@@ -1,0 +1,248 @@
+[gd_scene format=3 uid="uid://q0ithogtgsbl"]
+
+[ext_resource type="Script" uid="uid://bohnw3saex0kx" path="res://scripts/ui/main_menu.gd" id="1_main_menu"]
+
+[node name="MainMenu" type="Control" unique_id=1826966511]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main_menu")
+
+[node name="Background" type="ColorRect" parent="." unique_id=81222240]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09, 0.11, 0.18, 0.88)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=526279721]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer" unique_id=142451124]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ShellPanel" type="PanelContainer" parent="MarginContainer/CenterContainer" unique_id=190643766]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(860, 512)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/CenterContainer/ShellPanel" unique_id=935185518]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer" unique_id=33502546]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=80349099]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Fokker League"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=1335552954]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Host a custom letter league with multiple modes and language support"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OptionsGrid" type="GridContainer" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=1220569985]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="PlayerNameLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=282643121]
+layout_mode = 2
+text = "Player name"
+
+[node name="PlayerNameEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=322868087]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Player name"
+
+[node name="ServerNameLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=523351668]
+layout_mode = 2
+text = "League name"
+
+[node name="ServerNameEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1409582437]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "League name"
+
+[node name="AddressLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=24870464]
+layout_mode = 2
+text = "Server address"
+
+[node name="AddressEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=396004892]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Server address"
+
+[node name="PortLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1958335018]
+layout_mode = 2
+text = "Port"
+
+[node name="PortEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1649085463]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Port"
+
+[node name="GameModeLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=806521845]
+layout_mode = 2
+text = "Game mode"
+
+[node name="GameModeOption" type="OptionButton" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1067014481]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="LanguageLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1420760392]
+layout_mode = 2
+text = "Language"
+
+[node name="LanguageOption" type="OptionButton" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1860051557]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VocabularyLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=585206241]
+layout_mode = 2
+text = "Vocabulary"
+
+[node name="VocabularyOption" type="OptionButton" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=616187979]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="DuplicatePolicyLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=669605420]
+layout_mode = 2
+text = "Duplicate handling"
+
+[node name="DuplicatePolicyOption" type="OptionButton" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=926296504]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MaxPlayersLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1547397477]
+layout_mode = 2
+text = "Max players"
+
+[node name="MaxPlayersEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=472950571]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Max players"
+
+[node name="RoundsLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1988642769]
+layout_mode = 2
+text = "Rounds"
+
+[node name="RoundsEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1097474765]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Rounds"
+
+[node name="RoundTimeLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=566990278]
+layout_mode = 2
+text = "Round time (seconds)"
+
+[node name="RoundTimeEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=326882941]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Round time in seconds"
+
+[node name="ResultsDelayLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1972964761]
+layout_mode = 2
+text = "Results delay (seconds)"
+
+[node name="ResultsDelayEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=709442973]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Results delay"
+
+[node name="LettersLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1872318555]
+layout_mode = 2
+text = "Letters per round"
+
+[node name="LettersEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=3115222]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Letters per round"
+
+[node name="VowelsLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1887675082]
+layout_mode = 2
+text = "Vowels per round"
+
+[node name="VowelsEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=373647623]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Vowels per round"
+
+[node name="MinWordLengthLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1734515002]
+layout_mode = 2
+text = "Minimum word length"
+
+[node name="MinWordLengthEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1110247224]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Minimum word length"
+
+[node name="MaxWordsLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1230830232]
+layout_mode = 2
+text = "Max words per submission"
+
+[node name="MaxWordsEdit" type="LineEdit" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/OptionsGrid" unique_id=1794492380]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Max words per submission"
+
+[node name="ModeDescriptionLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=452881201]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Pick a game mode to load its default host settings."
+autowrap_mode = 3
+
+[node name="ButtonRow" type="HBoxContainer" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=968217524]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="HostButton" type="Button" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/ButtonRow" unique_id=1131297901]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Host League"
+
+[node name="JoinButton" type="Button" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer/ButtonRow" unique_id=2030148567]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Join League"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/CenterContainer/ShellPanel/ScrollContainer/VBoxContainer" unique_id=1376155130]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Ready."
+autowrap_mode = 3

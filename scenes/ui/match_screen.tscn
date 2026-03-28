@@ -1,0 +1,235 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/match_screen.gd" id="1_match"]
+
+[node name="MatchScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_match")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.09, 0.16, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Root" type="VBoxContainer" parent="MarginContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="HeaderPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/HeaderPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/HeaderPanel/HeaderBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Round 1"
+
+[node name="MetaRow" type="HBoxContainer" parent="MarginContainer/ScrollContainer/Root/HeaderPanel/HeaderBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TimerLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/HeaderPanel/HeaderBox/MetaRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Time left: 0s"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/HeaderPanel/HeaderBox/MetaRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Waiting for round..."
+
+[node name="RackPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RackBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/RackPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="RackTitle" type="Label" parent="MarginContainer/ScrollContainer/Root/RackPanel/RackBox"]
+layout_mode = 2
+text = "Letter Bank"
+
+[node name="LettersFlow" type="HFlowContainer" parent="MarginContainer/ScrollContainer/Root/RackPanel/RackBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="BodyGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 3
+
+[node name="StandingsPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(280, 0)
+
+[node name="StandingsBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/StandingsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StandingsHeader" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/StandingsPanel/StandingsBox"]
+layout_mode = 2
+text = "League Standings"
+
+[node name="StandingsList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/StandingsPanel/StandingsBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CenterColumn" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+custom_minimum_size = Vector2(360, 0)
+
+[node name="BoardPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BoardBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BoardTitle" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox"]
+layout_mode = 2
+text = "Build Board"
+
+[node name="BoardHintLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Drag letters from the bank onto the board to visually sketch words."
+
+[node name="BoardGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 5
+
+[node name="BoardWordsLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Board words: -"
+
+[node name="BoardButtonRow" type="HBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ApplyBoardButton" type="Button" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox/BoardButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Copy Board Words"
+
+[node name="ClearBoardButton" type="Button" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/BoardPanel/BoardBox/BoardButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Reset Board"
+
+[node name="SubmissionPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SubmissionBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/SubmissionPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SubmissionTitle" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/SubmissionPanel/SubmissionBox"]
+layout_mode = 2
+text = "Word Entry"
+
+[node name="SubmissionHintLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/SubmissionPanel/SubmissionBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Build your best set of words from the current rack."
+
+[node name="SubmissionEdit" type="TextEdit" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/SubmissionPanel/SubmissionBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 180)
+placeholder_text = "Enter words separated by spaces, commas, or new lines"
+
+[node name="SubmitButton" type="Button" parent="MarginContainer/ScrollContainer/Root/BodyGrid/CenterColumn/SubmissionPanel/SubmissionBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Lock In Submission"
+
+[node name="SummaryPanel" type="PanelContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(280, 0)
+
+[node name="SummaryBox" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/SummaryPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SummaryHeader" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/SummaryPanel/SummaryBox"]
+layout_mode = 2
+text = "Round Feed"
+
+[node name="SummaryLabel" type="Label" parent="MarginContainer/ScrollContainer/Root/BodyGrid/SummaryPanel/SummaryBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Waiting for round..."
+
+[node name="SummaryList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/Root/BodyGrid/SummaryPanel/SummaryBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
